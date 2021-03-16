@@ -1,0 +1,18 @@
+Vous n'avez pas la possibilité de faire l'étape 9 sur votre hébergeur, créer un fichier .htaccess à la racine du dossier qui contient le CMS puis copier coller ce code
+
+```
+RewriteEngine On
+RewriteBase /
+
+RewriteCond %{THE_REQUEST} /public/([^\s?]*) [NC]
+RewriteRule ^ %1 [L,NE,R=302]
+
+RewriteRule ^((?!public/).*)$ public/ [L,NC]
+
+# Protéger les fichiers .htaccess et .htpasswds
+<Files ~ "^.*\.([Hh][Tt][AaPp])">
+order allow,deny
+deny from all
+satisfy all
+</Files>
+```
