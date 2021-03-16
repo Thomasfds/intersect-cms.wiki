@@ -24,7 +24,7 @@ L’installation :
 7- Aller ensuite dans la structure de la table cms_setting, modifier les champs default_value et value en text
 8- compléter les informations présente dans la table 
 
-* api_server : http://votreip/:votreport
+* api_server : http://votreip:votreport
 * api_username : le nom du compte ayant les accès API
 * api_password : le mot de passe hash en 256 https://emn178.github.io/online-tools/sha256.html
 * base_url : l’url de votre site internet https://monsite.mondomaine/
