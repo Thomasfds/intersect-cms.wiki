@@ -22,6 +22,7 @@ L’installation :
 * Default_value : #
 
 7- Aller ensuite dans la structure de la table cms_setting, modifier les champs default_value et value en text
+
 8- compléter les informations présente dans la table 
 
 * api_server : http://votreip:votreport
