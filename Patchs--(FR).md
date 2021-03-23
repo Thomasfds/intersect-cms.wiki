@@ -54,6 +54,8 @@ Cas 1 (2 lignes)
 
 `Taille/Valeur : 255`
 
+`Cocher la case null`
+
 Cas 2 (3 lignes)
 
 `Nom : password`
@@ -69,6 +71,8 @@ Cas 2 (3 lignes)
 `Type : varchar`
 
 `Taille/Valeur : 255`
+
+`Cocher la case null`
 
 ***
 
