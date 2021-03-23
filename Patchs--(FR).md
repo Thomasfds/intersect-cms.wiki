@@ -34,3 +34,53 @@ Vous pouvez désormais testé la réinitialisation du mot de passe, mais attenti
 ### Description SEO
 
 Le SEO vous permet d'avoir une meilleur visibilité sur Google et les réseaux sociaux, dans l'administration et paramètres du site, vous avez dorénavant le champ `DESCRIPTION SEO` pensez à le modifier selon la description que vous avez déjà pu mettre lors de l'étape 11 de l'installation.
+
+### Modification dans la base de donnée
+La modification du système de connexion, nous oblige à modifier la table "cms_users" de votre base de donnée, cliquer sur "cms_users", ensuite cliquer sur "Structure", plus bas, une ligne ajouter 1 colonne(s) est afficher, si vous avez déjà le champ "username" mettez 2 puis cliquer sur exécuté, sinon mettez 3 puis cliquer sur exécuté.
+
+Cas 1 (2 lignes)
+
+`Nom : password`
+
+`Type : varchar`
+
+`Taille/Valeur : 255`
+
+***
+
+`Nom : password_token`
+
+`Type : varchar`
+
+`Taille/Valeur : 255`
+
+Cas 2 (3 lignes)
+
+`Nom : password`
+
+`Type : varchar`
+
+`Taille/Valeur : 255`
+
+***
+
+`Nom : password_token`
+
+`Type : varchar`
+
+`Taille/Valeur : 255`
+
+***
+
+`Nom : username`
+
+`Type : varchar`
+
+`Taille/Valeur : 255`
+
+Une fois les informations bien renseigner cliquer sur enregistrer.
+
+Et voilà vous pouvez profitez des nouveautés de cette version, **pensez à bien supprimer le contenu du dossier cache pour que toutes les modifications soit bien prise en compte**.
+
+
+
