@@ -9,9 +9,13 @@ L’ip du serveur et son port
 L’installation :
 
 1- Mettre en ligne l’ensemble des fichiers du git sur votre serveur web
+
 2 – Paramétrer le fichier preferences.php dans App (ligne 32 à 36 pour vos données concernant la base de donnée web)
+
 3- Aller sur votre panel de base de donnée web (phpmyadmin), importé le fichier cms_database.sql
+
 4- Importé le fichier patch_1.sql
+
 5- Rendez-vous dans la table cms_lang, cliquer sur insérer puis insérer les données identique au screen ci-dessous
 
 ![](https://cdn.discordapp.com/attachments/805582057237119018/821423879230062644/unknown.png)
