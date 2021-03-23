@@ -31,7 +31,9 @@ L’installation :
 * base_url : l’url de votre site internet https://monsite.mondomaine/
 
 9- Pointé le domaine de votre site vers le dossier public du CMS sur votre serveur web
+
 10- Changer l’image SEO dans le dossier « public/assets/general/seo/seo.png » (format .png obligatoire) 
+
 11 – Modifier les descriptions dans App/templates pour les fichiers :
 
 * html.twig (block seo en haut de page pour tous les twig)
