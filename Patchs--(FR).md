@@ -9,6 +9,7 @@ Patch disponible :
 ## Téléchargement
 
 Lien de téléchargement : 
+https://github.com/Thomasfds/intersect-cms/releases/tag/1.1
 
 ## Installation
 ### Les dossiers et fichiers
