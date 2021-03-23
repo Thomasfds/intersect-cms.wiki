@@ -31,4 +31,6 @@ Remplacer ensuite, plus bas les `NomDuJeu` par le nom de votre jeu.
 
 Vous pouvez désormais testé la réinitialisation du mot de passe, mais attention si vous effectuer celle-ci sur le compte contrôlant l'API, il vous faudra modifier les informations adéquates en base de donnée (api_password).
 
+### Description SEO
 
+Le SEO vous permet d'avoir une meilleur visibilité sur Google et les réseaux sociaux, dans l'administration et paramètres du site, vous avez dorénavant le champ `DESCRIPTION SEO` pensez à le modifier selon la description que vous avez déjà pu mettre lors de l'étape 11 de l'installation.
